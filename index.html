@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="hi" id="html-root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <!-- Google Font (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Calculator ka main container -->
+    <div class="calculator">
+
+        <!-- Theme Switcher -->
+        <div class="theme-switcher-container">
+            <button id="theme-switcher" class="theme-switcher">
+                <!-- Moon Icon (Default - Light Mode) -->
+                <svg id="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <!-- Sun Icon (Hidden - Dark Mode) -->
+                <svg id="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Display Area -->
+        <div id="display" class="display">
+            <!-- Pehle ka operand (chhota text) -->
+            <div id="previous-operand" class="display-text previous-operand"></div>
+            <!-- Current operand (bada text) -->
+            <div id="current-operand" class="display-text current-operand">0</div>
+        </div>
+
+        <!-- Button Grid -->
+        <div class="keypad">
+            <!-- Row 1 -->
+            <button data-all-clear class="btn btn-function">AC</button>
+            <button data-sign class="btn btn-function">+/-</button>
+            <button data-percent class="btn btn-function">%</button>
+            <button data-operator="/" class="btn btn-operator">÷</button>
+
+            <!-- Row 2 -->
+            <button data-number="7" class="btn btn-number">7</button>
+            <button data-number="8" class="btn btn-number">8</button>
+            <button data-number="9" class="btn btn-number">9</button>
+            <button data-operator="*" class="btn btn-operator">×</button>
+
+            <!-- Row 3 -->
+            <button data-number="4" class="btn btn-number">4</button>
+            <button data-number="5" class="btn btn-number">5</button>
+            <button data-number="6" class="btn btn-number">6</button>
+            <button data-operator="-" class="btn btn-operator">−</button>
+
+            <!-- Row 4 -->
+            <button data-number="1" class="btn btn-number">1</button>
+            <button data-number="2" class="btn btn-number">2</button>
+            <button data-number="3" class="btn btn-number">3</button>
+            <button data-operator="+" class="btn btn-operator">+</button>
+
+            <!-- Row 5 -->
+            <button data-number="0" class="btn btn-number col-span-2">0</button>
+            <button data-decimal class="btn btn-number">.</button>
+            <button data-equals class="btn btn-operator">=</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
